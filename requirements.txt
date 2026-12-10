@@ -7,3 +7,4 @@ pytest~=7.4.3
 requests_cache~=1.1.1
 scipy~=1.16.3
 sympy~=1.12
+z3-solver~=5.4.1.0
